@@ -43,3 +43,18 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# 端末のログ・調査用の出力（個人情報を含むためコミットしない）
+/fulllog*.txt
+/alarms*.txt
+/package.txt
+/crash_log*.txt
+/flutter_*.png
+
+# 各PCで自動生成されるファイル（PCのユーザー名を含む）
+.gradle/
+local.properties
+**/Flutter/ephemeral/
+**/flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
